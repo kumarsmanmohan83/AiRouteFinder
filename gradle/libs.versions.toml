@@ -1,0 +1,525 @@
+[versions]
+amplitudeUat = "1.18.0"
+credentials = "1.5.0"
+credentialsPlayServicesAuth = "1.5.0"
+firebaseCrashlyticsGradle = "3.0.4"
+googleid = "1.1.1"
+googleServices = "4.4.3"
+gradle = "8.11.0-rc02"
+kotlin = "2.1.20"
+appcompat = "1.5.1"
+kotlinGradlePlugin = "2.0.0"
+material = "1.7.0"
+cardview = "1.0.0"
+navigationCompose = "2.9.0"
+perfPlugin = "1.4.2"
+recyclerview = "1.3.2"
+constraintlayout = "2.1.4"
+play-app-update = "2.1.0"
+flexbox = "3.0.0"
+security-crypto = "1.1.0-alpha06"
+activity = "1.9.0"
+activity-ktx = "1.9.1"
+fragment-ktx = "1.5.4"
+compose-foundation = "1.7.8"
+compose-ui-tooling = "1.8.3"
+room = "2.7.2"
+compressor = "3.0.1"
+gson = "2.10.1"
+okhttp = "4.11.0"
+retrofit = "2.9.0"
+rxjava = "2.2.12"
+rxandroid = "2.1.1"
+glide = "4.14.0"
+coil-svg = "1.2.0"
+photoview = "1.2.3"
+play-services-location = "21.0.1"
+play-services-maps = "19.0.0"
+play-services-auth = "21.3.0"
+play-services-auth-api-phone = "18.1.0"
+firebase-core = "21.1.1"
+firebase-perf = "20.3.0"
+firebase-messaging = "23.1.0"
+firebase-crashlytics = "18.6.0"
+firebase-database = "20.1.0"
+lottie = "6.3.0"
+paginate = "0.5.1"
+infinite-viewpager = "1.1.8"
+balloon = "1.1.5"
+image-cropper = "4.6.0"
+legacy-support-v4 = "1.0.0"
+dexter = "6.2.3"
+ucrop = "2.2.9-native"
+toggle = "1.1.0"
+circleimageview = "3.1.0"
+barcode-scanner = "1.9"
+trustkit = "1.1.3"
+rootbeer = "0.0.8"
+biometric = "1.1.0"
+pin-edittext = "1.2.6"
+sdp-android = "1.0.6"
+ssp-android = "1.0.6"
+mp-android-chart = "v3.1.0"
+junit = "4.13.2"
+androidx-test-junit = "1.1.4"
+espresso-core = "3.5.0"
+simple-cropview = "1.1.8"
+permissions-dispatcher = "4.8.0"
+lifecycle-extensions = "1.1.1"
+simple-tooltip = "1.1.0"
+msal = "2.0.8"
+pdf-viewer = "3.2.0-beta.1"
+download-manager-plus = "1.4.2"
+firebase-bom = "32.6.0"
+page-indicator = "0.2.8"
+work-runtime = "2.7.1"
+lifecycle-common = "2.5.1"
+lifecycle-runtime-ktx = "2.5.1"
+lifecycle-extensions-new = "2.2.0"
+lifecycle-livedata-ktx = "2.5.1"
+lifecycle-compiler = "1.1.1"
+material-datetimepicker = "4.2.3"
+android-gif-drawable = "1.2.22"
+code-scanner = "2.3.0"
+mlkit-barcode-scanning = "17.3.0"
+camera-camera2 = "1.3.4"
+camera-lifecycle = "1.3.4"
+camera-view = "1.3.4"
+play-services-vision = "19.0.0"
+zxing-core = "3.4.1"
+zxing-android-embedded = "4.2.0"
+play-services-mlkit-barcode-scanning = "17.2.0"
+bouncycastle = "1.70"
+browser = "1.8.0"
+tink-android = "1.4.0"
+coroutines = "1.7.3"
+moshi-kotlin = "1.12.0"
+kotlin-reflect = "1.6.10"
+constraintlayout-compose = "1.0.1"
+jwt-java = "1.2.0"
+java-jwt = "4.0.0"
+jwtdecode = "2.0.1"
+retrofit-converter-scalars = "2.4.0"
+eventbus = "3.3.0"
+timber = "5.0.1"
+realtimeblurview = "1.2.1"
+squircleview = "0.6.1"
+compose-runtime = "1.8.3"
+compose-ui = "1.8.3"
+activity-compose = "1.10.1"
+compose-bom = "2025.06.01"
+lifecycle-runtime-compose = "2.9.1"
+paging-compose = "3.3.6"
+paging-runtime = "3.3.6"
+lifecycle-viewmodel-compose = "2.9.1"
+compose-runtime-livedata = "1.8.3"
+coil3-compose = "3.0.4"
+coil3-network-okhttp = "3.0.4"
+squircle-shape = "3.0.0"
+accompanist-pager = "0.36.0"
+accompanist-pager-indicators = "0.36.0"
+lottie-compose = "6.6.7"
+kotlinxSerializationJson = "1.8.0"
+android-maps-utils = "3.14.0"
+hilt-android = "2.56.1"
+places = "3.5.0"
+
+[libraries]
+# Android Core Libraries
+amplitude-analytics = { module = "com.amplitude:analytics-android", version.ref = "amplitudeUat" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+androidx-credentials-play-services-auth = { group = "androidx.credentials", name = "credentials-play-services-auth", version.ref = "credentialsPlayServicesAuth" }
+androidx-credentials = { group = "androidx.credentials", name = "credentials", version.ref = "credentials" }
+firebase-crashlytics-gradle = { module = "com.google.firebase:firebase-crashlytics-gradle", version.ref = "firebaseCrashlyticsGradle" }
+google-material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-cardview = { group = "androidx.cardview", name = "cardview", version.ref = "cardview" }
+androidx-recyclerview = { group = "androidx.recyclerview", name = "recyclerview", version.ref = "recyclerview" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+google-play-app-update = { group = "com.google.android.play", name = "app-update", version.ref = "play-app-update" }
+google-flexbox = { group = "com.google.android.flexbox", name = "flexbox", version.ref = "flexbox" }
+androidx-security-crypto = { group = "androidx.security", name = "security-crypto", version.ref = "security-crypto" }
+androidx-activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+androidx-activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activity-ktx" }
+androidx-compose-foundation = { group = "androidx.compose.foundation", name = "foundation-android", version.ref = "compose-foundation" }
+androidx-compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling", version.ref = "compose-ui-tooling" }
+
+# Room Components
+androidx-room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+androidx-room-rxjava2 = { group = "androidx.room", name = "room-rxjava2", version.ref = "room" }
+androidx-room-guava = { group = "androidx.room", name = "room-guava", version.ref = "room" }
+androidx-room-testing = { group = "androidx.room", name = "room-testing", version.ref = "room" }
+
+# Image Upload Libraries
+androidx-fragment-ktx = { group = "androidx.fragment", name = "fragment-ktx", version.ref = "fragment-ktx" }
+google-services = { module = "com.google.gms:google-services", version.ref = "googleServices" }
+gradle = { module = "com.android.tools.build:gradle", version.ref = "gradle" }
+kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlinGradlePlugin" }
+perf-plugin = { module = "com.google.firebase:perf-plugin", version.ref = "perfPlugin" }
+zelory-compressor = { group = "id.zelory", name = "compressor", version.ref = "compressor" }
+
+# Networking Libraries
+google-gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
+okhttp3-okhttp = { group = "com.squareup.okhttp3", name = "okhttp", version.ref = "okhttp" }
+okhttp3-logging-interceptor = { group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "okhttp" }
+okhttp3-tls = { group = "com.squareup.okhttp3", name = "okhttp-tls", version.ref = "okhttp" }
+retrofit2-retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
+retrofit2-converter-gson = { group = "com.squareup.retrofit2", name = "converter-gson", version.ref = "retrofit" }
+retrofit2-adapter-rxjava2 = { group = "com.squareup.retrofit2", name = "adapter-rxjava2", version.ref = "retrofit" }
+
+# RxJava Libraries
+rxjava2-rxjava = { group = "io.reactivex.rxjava2", name = "rxjava", version.ref = "rxjava" }
+rxjava2-rxandroid = { group = "io.reactivex.rxjava2", name = "rxandroid", version.ref = "rxandroid" }
+
+# Image Libraries
+glide = { group = "com.github.bumptech.glide", name = "glide", version.ref = "glide" }
+coil-svg = { group = "io.coil-kt", name = "coil-svg", version.ref = "coil-svg" }
+photoview = { group = "com.github.chrisbanes.photoview", name = "library", version.ref = "photoview" }
+
+# Google Play Services
+google-play-services-location = { group = "com.google.android.gms", name = "play-services-location", version.ref = "play-services-location" }
+google-play-services-maps = { group = "com.google.android.gms", name = "play-services-maps", version.ref = "play-services-maps" }
+google-play-services-auth = { group = "com.google.android.gms", name = "play-services-auth", version.ref = "play-services-auth" }
+google-play-services-auth-api-phone = { group = "com.google.android.gms", name = "play-services-auth-api-phone", version.ref = "play-services-auth-api-phone" }
+
+# Firebase
+firebase-core = { group = "com.google.firebase", name = "firebase-core", version.ref = "firebase-core" }
+firebase-perf = { group = "com.google.firebase", name = "firebase-perf", version.ref = "firebase-perf" }
+firebase-messaging = { group = "com.google.firebase", name = "firebase-messaging", version.ref = "firebase-messaging" }
+firebase-crashlytics = { group = "com.google.firebase", name = "firebase-crashlytics", version.ref = "firebase-crashlytics" }
+firebase-database = { group = "com.google.firebase", name = "firebase-database", version.ref = "firebase-database" }
+
+# UI & Animation Libraries
+lottie = { group = "com.airbnb.android", name = "lottie", version.ref = "lottie" }
+paginate = { group = "com.github.markomilos", name = "paginate", version.ref = "paginate" }
+infinite-viewpager = { group = "com.github.hanihashemi", name = "InfiniteViewPagerWithIndicator", version.ref = "infinite-viewpager" }
+balloon = { group = "com.github.skydoves", name = "balloon", version.ref = "balloon" }
+simple-tooltip = { group = "com.github.douglasjunior", name = "android-simple-tooltip", version.ref = "simple-tooltip" }
+
+# Image Processing & Cropping
+image-cropper = { group = "com.vanniktech", name = "android-image-cropper", version.ref = "image-cropper" }
+ucrop = { group = "com.github.yalantis", name = "ucrop", version.ref = "ucrop" }
+simple-cropview = { group = "com.isseiaoki", name = "simplecropview", version.ref = "simple-cropview" }
+circleimageview = { group = "de.hdodenhof", name = "circleimageview", version.ref = "circleimageview" }
+
+# Utility Libraries
+androidx-legacy-support-v4 = { group = "androidx.legacy", name = "legacy-support-v4", version.ref = "legacy-support-v4" }
+dexter = { group = "com.karumi", name = "dexter", version.ref = "dexter" }
+toggle = { group = "com.github.angads25", name = "toggle", version.ref = "toggle" }
+sdp-android = { group = "com.intuit.sdp", name = "sdp-android", version.ref = "sdp-android" }
+ssp-android = { group = "com.intuit.ssp", name = "ssp-android", version.ref = "ssp-android" }
+lifecycle-extensions = { group = "android.arch.lifecycle", name = "extensions", version.ref = "lifecycle-extensions" }
+kotlin-stdlib-jdk7 = { group = "org.jetbrains.kotlin", name = "kotlin-stdlib-jdk7", version.ref = "kotlin" }
+
+# Security & Authentication
+barcode-scanner = { group = "me.dm7.barcodescanner", name = "zxing", version.ref = "barcode-scanner" }
+trustkit = { group = "com.datatheorem.android.trustkit", name = "trustkit", version.ref = "trustkit" }
+rootbeer = { group = "com.scottyab", name = "rootbeer-lib", version.ref = "rootbeer" }
+androidx-biometric = { group = "androidx.biometric", name = "biometric", version.ref = "biometric" }
+pin-edittext = { group = "com.github.poovamraj", name = "PinEditTextField", version.ref = "pin-edittext" }
+msal = { group = "com.microsoft.identity.client", name = "msal", version.ref = "msal" }
+
+# Charts
+mp-android-chart = { group = "com.github.PhilJay", name = "MPAndroidChart", version.ref = "mp-android-chart" }
+
+# Permissions
+permissions-dispatcher = { group = "com.github.permissions-dispatcher", name = "permissionsdispatcher", version.ref = "permissions-dispatcher" }
+permissions-dispatcher-processor = { group = "com.github.permissions-dispatcher", name = "permissionsdispatcher-processor", version.ref = "permissions-dispatcher" }
+
+# Testing
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-test-ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "androidx-test-junit" }
+androidx-test-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espresso-core" }
+
+# PDF & File Management
+pdf-viewer = { group = "com.github.mhiew", name = "android-pdf-viewer", version.ref = "pdf-viewer" }
+download-manager-plus = { group = "com.github.SIARAY", name = "DownloadManagerPlus", version.ref = "download-manager-plus" }
+page-indicator = { group = "com.github.chahine", name = "pageindicator", version.ref = "page-indicator" }
+
+# Firebase BOM & Additional Services
+firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebase-bom" }
+firebase-config = { group = "com.google.firebase", name = "firebase-config" }
+firebase-analytics = { group = "com.google.firebase", name = "firebase-analytics" }
+
+# Work Manager
+androidx-work-runtime = { group = "androidx.work", name = "work-runtime", version.ref = "work-runtime" }
+
+# Lifecycle Components (Additional)
+androidx-lifecycle-common = { group = "androidx.lifecycle", name = "lifecycle-common", version.ref = "lifecycle-common" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycle-runtime-ktx" }
+androidx-lifecycle-extensions-new = { group = "androidx.lifecycle", name = "lifecycle-extensions", version.ref = "lifecycle-extensions-new" }
+androidx-lifecycle-livedata-ktx = { group = "androidx.lifecycle", name = "lifecycle-livedata-ktx", version.ref = "lifecycle-livedata-ktx" }
+lifecycle-compiler = { group = "android.arch.lifecycle", name = "compiler", version.ref = "lifecycle-compiler" }
+
+# Date & Time Picker
+material-datetimepicker = { group = "com.wdullaer", name = "materialdatetimepicker", version.ref = "material-datetimepicker" }
+
+# GIF Support
+android-gif-drawable = { group = "pl.droidsonroids.gif", name = "android-gif-drawable", version.ref = "android-gif-drawable" }
+
+# QR Code & Barcode Scanning
+code-scanner = { group = "com.github.yuriy-budiyev", name = "code-scanner", version.ref = "code-scanner" }
+google-mlkit-barcode-scanning = { group = "com.google.mlkit", name = "barcode-scanning", version.ref = "mlkit-barcode-scanning" }
+zxing-core = { group = "com.google.zxing", name = "core", version.ref = "zxing-core" }
+zxing-android-embedded = { group = "com.journeyapps", name = "zxing-android-embedded", version.ref = "zxing-android-embedded" }
+play-services-mlkit-barcode-scanning = { group = "com.google.android.gms", name = "play-services-mlkit-barcode-scanning", version.ref = "play-services-mlkit-barcode-scanning" }
+
+# Camera
+androidx-camera-camera2 = { group = "androidx.camera", name = "camera-camera2", version.ref = "camera-camera2" }
+androidx-camera-lifecycle = { group = "androidx.camera", name = "camera-lifecycle", version.ref = "camera-lifecycle" }
+androidx-camera-view = { group = "androidx.camera", name = "camera-view", version.ref = "camera-view" }
+play-services-vision = { group = "com.google.android.gms", name = "play-services-vision", version.ref = "play-services-vision" }
+
+# Cryptography & Security (Additional)
+bouncycastle = { group = "org.bouncycastle", name = "bcprov-jdk15on", version.ref = "bouncycastle" }
+tink-android = { group = "com.google.crypto.tink", name = "tink-android", version.ref = "tink-android" }
+
+# Browser & Custom Tabs
+androidx-browser = { group = "androidx.browser", name = "browser", version.ref = "browser" }
+
+# Coroutines
+kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "coroutines" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+
+
+# JSON & Serialization
+moshi-kotlin = { group = "com.squareup.moshi", name = "moshi-kotlin", version.ref = "moshi-kotlin" }
+retrofit-converter-scalars = { group = "com.squareup.retrofit2", name = "converter-scalars", version.ref = "retrofit-converter-scalars" }
+kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
+
+# Kotlin Reflection
+kotlin-reflect = { group = "org.jetbrains.kotlin", name = "kotlin-reflect", version.ref = "kotlin-reflect" }
+
+# JWT Libraries
+jwt-java = { group = "com.github.bastiaanjansen", name = "jwt-java", version.ref = "jwt-java" }
+java-jwt = { group = "com.auth0", name = "java-jwt", version.ref = "java-jwt" }
+jwtdecode = { group = "com.auth0.android", name = "jwtdecode", version.ref = "jwtdecode" }
+
+# Event Bus
+eventbus = { group = "org.greenrobot", name = "eventbus", version.ref = "eventbus" }
+
+# Logging
+timber = { group = "com.jakewharton.timber", name = "timber", version.ref = "timber" }
+
+# UI Effects
+realtimeblurview = { group = "com.github.mmin18", name = "realtimeblurview", version.ref = "realtimeblurview" }
+squircleview = { group = "app.juky", name = "squircleview", version.ref = "squircleview" }
+
+# Compose Framework
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "compose-bom" }
+androidx-compose-runtime = { group = "androidx.compose.runtime", name = "runtime-android", version.ref = "compose-runtime" }
+androidx-compose-ui = { group = "androidx.compose.ui", name = "ui-android", version.ref = "compose-ui" }
+androidx-compose-ui-base = { group = "androidx.compose.ui", name = "ui" }
+androidx-compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activity-compose" }
+androidx-constraintlayout-compose = { group = "androidx.constraintlayout", name = "constraintlayout-compose", version.ref = "constraintlayout-compose" }
+
+# Compose Lifecycle, Paging, Navigation
+androidx-lifecycle-runtime-compose = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "lifecycle-runtime-compose" }
+androidx-lifecycle-viewmodel-compose = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "lifecycle-viewmodel-compose" }
+androidx-compose-runtime-livedata = { group = "androidx.compose.runtime", name = "runtime-livedata", version.ref = "compose-runtime-livedata" }
+androidx-paging-compose = { group = "androidx.paging", name = "paging-compose", version.ref = "paging-compose" }
+androidx-paging-runtime = { group = "androidx.paging", name = "paging-runtime", version.ref = "paging-runtime" }
+androidx-navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigationCompose" }
+
+# Compose Image Loading
+coil3-compose = { group = "io.coil-kt.coil3", name = "coil-compose", version.ref = "coil3-compose" }
+coil3-network-okhttp = { group = "io.coil-kt.coil3", name = "coil-network-okhttp", version.ref = "coil3-network-okhttp" }
+
+# Compose UI Components
+squircle-shape = { group = "io.github.stoyan-vuchev", name = "squircle-shape", version.ref = "squircle-shape" }
+accompanist-pager = { group = "com.google.accompanist", name = "accompanist-pager", version.ref = "accompanist-pager" }
+accompanist-pager-indicators = { group = "com.google.accompanist", name = "accompanist-pager-indicators", version.ref = "accompanist-pager-indicators" }
+lottie-compose = { group = "com.airbnb.android", name = "lottie-compose", version.ref = "lottie-compose" }
+
+android-maps-utils = { group = "com.google.maps.android", name = "android-maps-utils", version.ref = "android-maps-utils" }
+hilt-android = { group = "com.google.dagger", name = "hilt-android", version.ref = "hilt-android" }
+hilt-compiler = { group = "com.google.dagger", name = "hilt-compiler", version.ref = "hilt-android" }
+
+places = { group = "com.google.android.libraries.places", name = "places", version.ref = "places" }
+
+googleid = { group = "com.google.android.libraries.identity.googleid", name = "googleid", version.ref = "googleid" }
+
+[bundles]
+room = [
+    "androidx-room-runtime",
+    "androidx-room-rxjava2",
+    "androidx-room-guava"
+]
+
+networking = [
+    "google-gson",
+    "okhttp3-okhttp",
+    "okhttp3-logging-interceptor",
+    "okhttp3-tls",
+    "retrofit2-retrofit",
+    "retrofit2-converter-gson",
+    "retrofit2-adapter-rxjava2"
+]
+
+rxjava = [
+    "rxjava2-rxjava",
+    "rxjava2-rxandroid"
+]
+
+image-upload = [
+    "androidx-fragment-ktx",
+    "zelory-compressor"
+]
+
+images = [
+    "glide",
+    "coil-svg",
+    "photoview"
+]
+
+google-play-services = [
+    "google-play-services-location",
+    "google-play-services-maps",
+    "google-play-services-auth",
+    "google-play-services-auth-api-phone"
+]
+
+firebase = [
+    "firebase-core",
+    "firebase-perf",
+    "firebase-messaging",
+    "firebase-crashlytics",
+    "firebase-database"
+]
+
+ui-animation = [
+    "lottie",
+    "balloon",
+    "simple-tooltip"
+]
+
+image-processing = [
+    "image-cropper",
+    "ucrop",
+    "simple-cropview",
+    "circleimageview"
+]
+
+security-auth = [
+    "barcode-scanner",
+    "trustkit",
+    "rootbeer",
+    "androidx-biometric",
+    "pin-edittext",
+    "msal"
+]
+
+utilities = [
+    "dexter",
+    "toggle",
+    "sdp-android",
+    "ssp-android",
+    "paginate",
+    "infinite-viewpager"
+]
+
+testing = [
+    "junit",
+    "androidx-test-ext-junit",
+    "androidx-test-espresso-core"
+]
+
+pdf-file-management = [
+    "pdf-viewer",
+    "download-manager-plus",
+    "page-indicator"
+]
+
+firebase-additional = [
+    "firebase-config",
+    "firebase-analytics"
+]
+
+lifecycle-advanced = [
+    "androidx-lifecycle-common",
+    "androidx-lifecycle-runtime-ktx",
+    "androidx-lifecycle-extensions-new",
+    "androidx-lifecycle-livedata-ktx"
+]
+
+qr-barcode-scanning = [
+    "code-scanner",
+    "google-mlkit-barcode-scanning",
+    "zxing-core",
+    "zxing-android-embedded",
+    "play-services-mlkit-barcode-scanning"
+]
+
+camera = [
+    "androidx-camera-camera2",
+    "androidx-camera-lifecycle",
+    "androidx-camera-view",
+    "play-services-vision"
+]
+
+cryptography-security = [
+    "bouncycastle",
+    "tink-android",
+]
+
+coroutines = [
+    "kotlinx-coroutines-core",
+    "kotlinx-coroutines-android"
+]
+
+
+json-serialization = [
+    "moshi-kotlin",
+    "retrofit-converter-scalars",
+]
+
+serialization = [
+    "kotlinx-serialization-json"
+]
+
+jwt = [
+    "jwt-java",
+    "java-jwt",
+    "jwtdecode"
+]
+
+compose-ui = [
+    "androidx-compose-ui-base",
+    "androidx-compose-ui-graphics",
+    "androidx-compose-ui-tooling-preview",
+    "androidx-compose-material3"
+]
+
+compose-lifecycle = [
+    "androidx-lifecycle-runtime-compose",
+    "androidx-lifecycle-viewmodel-compose",
+    "androidx-compose-runtime-livedata"
+]
+
+compose-paging = [
+    "androidx-paging-compose",
+    "androidx-paging-runtime"
+]
+
+compose-navigation = [
+    "androidx-navigation-compose"
+]
+
+compose-image = [
+    "coil3-compose",
+    "coil3-network-okhttp"
+]
+
+compose-components = [
+    "squircle-shape",
+    "accompanist-pager",
+    "accompanist-pager-indicators",
+    "lottie-compose"
+]
+
+maps-utils = [
+    "android-maps-utils"
+]
