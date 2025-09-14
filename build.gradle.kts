@@ -28,15 +28,5 @@ allprojects {
         maven(url = "https://maven.google.com/")
         maven(url = "https://pkgs.dev.azure.com/MicrosoftDeviceSDK/DuoSDK-Public/_packaging/Duo-SDK-Feed/maven/v1")
         maven(url = "https://maven.aliyun.com/repository/jcenter")
-        maven {
-            credentials {
-                username = System.getenv("LIVENESS_SDK_USER_NAME") ?: ""
-                password = System.getenv("LIVENESS_SDK_PASSWORD") ?: ""
-            }
-            authentication {
-                create<BasicAuthentication>("basic")
-            }
-            url = uri("https://app.karza.in/package-registry/android/releases/")
-        }
     }
 }

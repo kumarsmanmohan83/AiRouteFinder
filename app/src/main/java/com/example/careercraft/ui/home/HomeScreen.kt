@@ -1,5 +1,6 @@
 package com.example.careercraft.ui.home
 
+import android.os.Bundle
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -20,12 +21,19 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
+import com.example.careercraft.data.LatLng
 import com.example.careercraft.utils.MapUtils.CityPicker
+import com.google.android.libraries.places.api.model.Place
+import timber.log.Timber
 
 @Composable
 fun HomeScreen(navController: NavController) {
-    var fromCity by remember { mutableStateOf("") }
-    var toCity by remember { mutableStateOf("") }
+//    var fromCity by remember { mutableStateOf("") }
+//    var toCity by remember { mutableStateOf("") }
+
+    //declare states for selected places of type Place
+    var fromPlace by remember { mutableStateOf<Place?>(null) }
+    var toPlace by remember { mutableStateOf<Place?>(null) }
 
     Column(
         modifier = Modifier
@@ -40,24 +48,39 @@ fun HomeScreen(navController: NavController) {
 
         CityPicker(
             label = "From City",
-            selectedCity = fromCity,
-            onCitySelected = { fromCity = it }
+            selectedCity = fromPlace?.name ?: "",
+            onCitySelected = {
+                fromPlace = it
+
+            }
         )
 
         Spacer(modifier = Modifier.height(12.dp))
 
         CityPicker(
             label = "To City",
-            selectedCity = toCity,
-            onCitySelected = { toCity = it }
+            selectedCity = toPlace?.name ?: "",
+            onCitySelected = { toPlace = it }
         )
 
         Spacer(modifier = Modifier.height(20.dp))
 
         Button(
             onClick = {
-                if (fromCity.isNotEmpty() && toCity.isNotEmpty()) {
-                    navController.navigate("results/$fromCity/$toCity")
+                if (fromPlace != null && toPlace != null) {
+                    val fromLatLong = LatLng(fromPlace?.latLng?.latitude ?: 0.0,fromPlace?.latLng?.longitude ?: 0.0)
+                    val toLatLong = LatLng(toPlace?.latLng?.latitude ?: 0.0,toPlace?.latLng?.longitude ?: 0.0)
+                    // ✅ Save to SavedStateHandle of the current entry
+                    navController.currentBackStackEntry
+                        ?.savedStateHandle
+                        ?.set("fromLatLong", fromLatLong)
+
+                    navController.currentBackStackEntry
+                        ?.savedStateHandle
+                        ?.set("toLatLong", toLatLong)
+
+                    // Navigate with string params only
+                    navController.navigate("results/${fromPlace?.name}/${toPlace?.name}")
                 }
             },
             modifier = Modifier.fillMaxWidth()

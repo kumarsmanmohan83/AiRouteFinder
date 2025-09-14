@@ -21,8 +21,10 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.example.careercraft.data.LatLng
 import com.example.careercraft.data.Screen
 import com.example.careercraft.ui.dashboard.DashboardScreen
+import com.example.careercraft.ui.home.CommuteResultScreen
 import com.example.careercraft.ui.home.ForecastScreen
 import com.example.careercraft.ui.home.HomeScreen
 import com.example.careercraft.ui.home.MapScreen
@@ -49,7 +51,16 @@ class MainActivity : ComponentActivity() {
                 composable("results/{from}/{to}") { backStackEntry ->
                     val from = backStackEntry.arguments?.getString("from") ?: ""
                     val to = backStackEntry.arguments?.getString("to") ?: ""
-                    ResultScreen(from, to)
+
+                    val fromLatLng = navController.previousBackStackEntry
+                        ?.savedStateHandle
+                        ?.get<LatLng>("fromLatLong") ?: LatLng(0.0, 0.0)
+
+                    val toLatLng = navController.previousBackStackEntry
+                        ?.savedStateHandle
+                        ?.get<LatLng>("toLatLong") ?: LatLng(0.0, 0.0)
+
+                    CommuteResultScreen(from,to,fromLatLng,toLatLng)
                 }
             }
         }

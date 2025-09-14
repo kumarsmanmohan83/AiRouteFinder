@@ -22,10 +22,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.example.careercraft" />
+                  <option name="mobileSdkAppId" value="1:1090380919628:android:d469779e38daf1a56215e9" />
+                  <option name="projectId" value="ai-route-finder-62e29" />
+                  <option name="projectNumber" value="1090380919628" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />

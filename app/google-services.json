@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1090380919628",
+    "project_id": "ai-route-finder-62e29",
+    "storage_bucket": "ai-route-finder-62e29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090380919628:android:d469779e38daf1a56215e9",
+        "android_client_info": {
+          "package_name": "com.example.careercraft"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLZixt8Tb6TLTCTwYUVt4Pu2ljRe7nIQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,5 +1,6 @@
 plugins {
     id("com.android.application")
+    id("com.google.gms.google-services")
     id("com.google.firebase.firebase-perf")
     id("com.google.firebase.crashlytics")
     id("org.jetbrains.kotlin.android")
@@ -190,11 +191,15 @@ dependencies {
     implementation(libs.bundles.maps.utils)
     implementation(libs.hilt.android)
     ksp(libs.hilt.compiler)
+    implementation(libs.hilt.navigation.compose)
 
     implementation(libs.androidx.credentials)
     implementation(libs.googleid)
 
     //google places
     implementation(libs.places)
+
+    implementation(libs.maps.compose)
+
 
 }
